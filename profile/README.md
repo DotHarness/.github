@@ -12,6 +12,5 @@ Most AI tools start with the individual. DotHarness starts with the project: the
 
 ## What We Build
 
-- [DotCraft](https://github.com/DotHarness/dotcraft): An AI agent that lives with the project.
-- [Oratorio](https://github.com/DotHarness/oratorio): The project board where agents collaborate with you.
-- [dotcraft-unity](https://github.com/DotHarness/dotcraft-unity): Use coding agents with the Unity Editor.
+- [DotCraft](https://github.com/DotHarness/dotcraft): An open-source, self-hosted, project-scoped agent runtime written in C#.
+- [dotcraft-unity](https://github.com/DotHarness/dotcraft-unity): Agent-native Unity Editor integration with in-editor chat and MCP gateway.
