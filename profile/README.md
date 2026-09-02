@@ -6,11 +6,10 @@
 
 ## About DotHarness
 
-DotHarness builds project-scoped agent infrastructure and products.
-
-Most AI tools start with the individual. DotHarness starts with the project: the repository, Unity project, client workspace, or internal tool where context and decisions actually live.
+DotHarness builds .NET agent infrastructure and products.
 
 ## What We Build
 
-- [DotCraft](https://github.com/DotHarness/dotcraft): An open-source, self-hosted, project-scoped agent runtime written in C#.
-- [dotcraft-unity](https://github.com/DotHarness/dotcraft-unity): Agent-native Unity Editor integration with in-editor chat and MCP gateway.
+- [DotCraft](https://github.com/DotHarness/dotcraft): The extensible agent harness for .NET.
+- [dotcraft-unity](https://github.com/DotHarness/dotcraft-unity): AI agent integration and automation for Unity.
+- (WIP)[universe](https://github.com/DotHarness/universe): Team-shared agent collaboration workspace.
