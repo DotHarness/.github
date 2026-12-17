@@ -10,7 +10,7 @@ Building the Next-Generation .NET Agent Harness.
 
 ## What We Build
 
-- [dotcraft](https://github.com/DotHarness/dotcraft): The agent harness for .NET. Embed it. Extend it. Drive it from anywhere.
+- [dotcraft](https://github.com/DotHarness/dotcraft): The open-source agent built on .NET.
 - [dotcraft-unity](https://github.com/DotHarness/dotcraft-unity): Unified AI agent integration and automation for Unity Editor.
 - [universe](https://github.com/DotHarness/universe): Agent as a Service for your team.
 - [acp-dotnet](https://github.com/DotHarness/acp-dotnet): .NET SDK for building Agent Client Protocol (ACP) clients and agents.
