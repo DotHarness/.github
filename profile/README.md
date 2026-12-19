@@ -1,6 +1,6 @@
 <div align="center">
 
-[![DotHarness project showcase](https://github.com/DotHarness/resources/raw/master/dotharness/profile-showcase.webp)](https://github.com/DotHarness)
+[![DotHarness project showcase](https://github.com/DotHarness/resources/raw/master/dotharness/profile-showcase.png)](https://github.com/DotHarness)
 
 </div>
 
